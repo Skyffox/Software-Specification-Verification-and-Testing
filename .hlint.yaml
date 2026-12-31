@@ -1,0 +1,18 @@
+# HLint settings. Run from this folder with: hlint .
+
+# Exercise functions keep the names they had when the labs were handed in.
+- ignore: {name: Use camelCase}
+
+# Matters of taste; the explicit versions are kept because they are easier to read.
+- ignore: {name: Use foldr}
+- ignore: {name: Use const}
+- ignore: {name: Use uncurry}
+- ignore: {name: Use infix}
+- ignore: {name: Use head}
+- ignore: {name: Use <&>}
+- ignore: {name: Use tuple-section}
+- ignore: {name: Use map with tuple-section}
+- ignore: {name: Avoid lambda using `infix`}
+
+# Files handed out by the course are left as they were.
+- ignore: {within: [Lecture1, Lecture2, Lecture3, Lecture4, Lecture5, SetOrd, LTS]}

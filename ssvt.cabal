@@ -1,0 +1,61 @@
+cabal-version:      2.4
+name:               ssvt
+version:            0.1.0.0
+synopsis:           Lab work and practice code for the SSVT course (2020-2021)
+build-type:         Simple
+extra-doc-files:    README.md
+
+-- This file replaces a requirements.txt: Cabal installs everything listed under
+-- build-depends automatically.
+common shared
+    default-language: Haskell2010
+    ghc-options:      -O1
+    build-depends:    base >=4.14 && <5, QuickCheck >=2.14 && <3, random >=1.2 && <2
+
+executable lab1
+    import:           shared
+    hs-source-dirs:   ssvt-labgroup-11/Lab1
+    main-is:          Lab1.hs
+    ghc-options:      -main-is Lab1
+
+executable lab2
+    import:           shared
+    hs-source-dirs:   ssvt-labgroup-11/Lab2
+    main-is:          Lab2.hs
+    ghc-options:      -main-is Lab2
+
+executable lab3
+    import:           shared
+    hs-source-dirs:   ssvt-labgroup-11/Lab3
+    main-is:          Lab3.hs
+    ghc-options:      -main-is Lab3
+    other-modules:    Lecture3, SetOrd
+
+executable lab4
+    import:           shared
+    hs-source-dirs:   ssvt-labgroup-11/Lab4
+    main-is:          Lab4.hs
+    ghc-options:      -main-is Lab4
+    other-modules:    SetOrd
+
+executable lab5
+    import:           shared
+    hs-source-dirs:   ssvt-labgroup-11/Lab5
+    main-is:          Lab5.hs
+    ghc-options:      -main-is Lab5
+    other-modules:    Lecture5
+
+executable lab6
+    import:           shared
+    hs-source-dirs:   ssvt-labgroup-11/Lab6LTS
+    main-is:          Lab6.hs
+    ghc-options:      -main-is Lab6
+    other-modules:    LTS
+
+-- Performance comparison of exercise 1 of Lab5.
+executable lab5-bench
+    import:           shared
+    hs-source-dirs:   ssvt-labgroup-11/Lab5
+    main-is:          Bench.hs
+    other-modules:    Lecture5
+    build-depends:    criterion >=1.5 && <1.7
